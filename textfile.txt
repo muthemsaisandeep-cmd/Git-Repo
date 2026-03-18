@@ -1,1 +1,2 @@
 This file belongs to git repo
+Coded as prerequisite 
